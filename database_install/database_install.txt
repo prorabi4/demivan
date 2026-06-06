@@ -15,3 +15,5 @@
 4. Проверка:
    USE mebelorg;
    SELECT * FROM products;
+5. Если сломалась бд:
+   drop database mebelorg;
